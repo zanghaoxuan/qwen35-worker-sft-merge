@@ -1,0 +1,42 @@
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+
+# Model weights, media caches, and large datasets
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.vfc
+*.sqlite
+*.sqlite3
+*.jsonl
+*.parquet
+*.mp4
+*.mkv
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Credentials & secrets
+.env
+*.api_key
+.api_key
+.swanlab_api_key
+*secret*
+*token*
+!**/tokenizer*
+
+# Runtime logs, scratch, and external binary deps
+deps/
+work/
+logs/
+outputs/
+*.log
+*.tmp
+.DS_Store

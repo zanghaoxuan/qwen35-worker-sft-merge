@@ -1,0 +1,24 @@
+name: eval-mix13-joint-step1500
+queueId: queue-20261102055440-sc3ia
+artifactId: proj-img-20261109123429-cu7aw
+framework: custom
+rdmaEnabled: false
+maxRuntimeSeconds: 21600
+command:
+- bash
+- -lc
+- bash /all-flash/tmp/eval-runs/exp-4b-worker-mix13-20261216/joint_step1500/run_local_8gpu.sh
+mounts:
+- directoryId: pv-20261102055241-7l2m5
+  subpath: zanghaoxuan
+  containerPath: /all-flash
+  access: rw
+- directoryId: pv-20261102055241-7l2m5
+  subpath: tangduyu/share
+  containerPath: /share
+  access: rw
+roles:
+- name: worker
+  replicas: 1
+  instanceTypeId: ml.h10096c.8xlarge
+environment: {}
